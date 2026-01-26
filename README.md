@@ -2,6 +2,9 @@
 
 A clean REST API for a personal blogging platform built with Node.js, Express, and MongoDB.
 
+🔗 **Live API:** [bb-cli-blog-api.onrender.com](https://bb-cli-blog-api.onrender.com)  
+🌐 🔗 **Live Demo:** [bb-cli-blog.netlify.app](https://bb-cli-blog.netlify.app/)
+
 ---
 
 ## 🚀 Features
@@ -115,3 +118,12 @@ Server runs on `http://localhost:3000`
 **Baibhav Baidya**  
 B.Tech CSE, 3rd Year  
 Building products & learning full-stack development
+
+---
+
+## 🚀 Deployment
+
+Deployed on **Render** with automatic builds from GitHub.
+
+**Live API:** [bb-cli-blog-api.onrender.com](https://bb-cli-blog-api.onrender.com)  
+**Frontend Demo:** [bb-cli-blog.netlify.app](https://bb-cli-blog.netlify.app/)
